@@ -1,0 +1,24 @@
+{
+    "name": "fusion-dashboard",
+    "version": "1.0.0",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "react": "^18.2.0"
+        "react-dom": "^18.2.0"
+        "plotly.js-dist": "^2.27.0"
+        "react-plotly.js": "^2.6.0"
+        "@plotly/plotly.js-dist-min": "^2.27.0",
+        "recharts": "^2.10.3",
+        "socket.io-client": "^4.7.4"
+    },
+    "devDependencies": {
+        "@types/react": "^18.2.37",
+        "@types/react-dom": "^18.2.15",
+        "@vitejs/plugin-react": "^4.1.1",
+        "@vite": "^5.0.4"
+    }
+}
